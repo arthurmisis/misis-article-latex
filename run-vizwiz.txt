@@ -1,0 +1,24 @@
+vocabulary 2021
+vocabulary 8386
+4319 {'constant': 0.67932, 'frequency': 0.77312, 1: 0.83113, 2: 0.83861}
+2365 {'constant': 0.75011, 'frequency': 0.83912, 1: 0.86511, 2: 0.8678}
+1954 {'constant': 0.59365, 'frequency': 0.59365, 1: 0.74343, 2: 0.75875}
+one substitution in new 480
+remaining new n, AP, positive rate 1474 0.7466963096921606 0.5800542740841248
+control visual errors 0
+control text scores {'What color is the square?': np.float64(0.8789668089132068), 'What is the expiration date?': np.float64(0.17853484342778198)}
+control text errors, AP 48 0.5
+0.5 3858 1086 162
+0.7 2399 453 988
+0.8 1639 233 1528
+0.9 313 15 2636
+0.95 151 9 2792
+mixed, pairs, errors 116 1417 319
+What is this? {'n1': 435.0, 'n0': 88.0, 'score': 0.8849808955668991}
+What does this say? {'n1': 26.0, 'n0': 35.0, 'score': 0.6351082914855818}
+What color is this? {'n1': 56.0, 'n0': 1.0, 'score': 0.9822633451343666}
+What is the expiration date? {'n1': 4.0, 'n0': 10.0, 'score': 0.17853484342778198}
+errors at 0.5 353
+normalized groups and errors 124 361
+constant 0.1592850277051322 [0.14609067 0.17206728]
+1 0.00748217613426283 [0.0038911  0.01191902]
